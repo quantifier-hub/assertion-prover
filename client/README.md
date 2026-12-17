@@ -51,7 +51,7 @@ each purchased token entitles a designated client program to
      (see https://github.com/quantifier-hub/assertion-prover/blob/main/client_manual.pdf for details).
      
 
-The price of one standard token:  € 60  for 30 days.
+The price of one standard token:  € 45  for 30 days.
 
 Inquiries and questions can be sent to:    assertion@quantifier.cloud 
 
